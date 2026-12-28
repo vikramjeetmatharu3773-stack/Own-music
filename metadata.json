@@ -1,0 +1,6 @@
+{
+  "name": "Luma",
+  "description": "Matte liquid glass local music player with 6 customizable music bars, synced lyrics, pro equalizer, Glass Lab theme studio, and AI cover art & music concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

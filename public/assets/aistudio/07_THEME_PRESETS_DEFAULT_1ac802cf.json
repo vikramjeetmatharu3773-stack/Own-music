@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 2,
+  "presets": [
+    {
+      "id": "classic_matte_slate",
+      "name": "Classic Matte Slate",
+      "description": "Balanced dark frosted liquid glass with clean white controls and waveform scrubber.",
+      "musicBarStyle": "WAVEFORM",
+      "blurPercent": 55,
+      "frostPercent": 45,
+      "tintPercent": 22,
+      "cornerRadiusPercent": 55,
+      "ambientGlowPercent": 35,
+      "animationSpeed": 1.0,
+      "amoledTrueBlack": false,
+      "accentHex": "#F4F6FA"
+    },
+    {
+      "id": "amoled_minimal",
+      "name": "AMOLED Minimal",
+      "description": "True pitch-black canvas with ultra-clean hairline frosted panels and classic line scrubber.",
+      "musicBarStyle": "CLASSIC_LINE",
+      "blurPercent": 35,
+      "frostPercent": 30,
+      "tintPercent": 14,
+      "cornerRadiusPercent": 45,
+      "ambientGlowPercent": 12,
+      "animationSpeed": 1.0,
+      "amoledTrueBlack": true,
+      "accentHex": "#FFFFFF"
+    },
+    {
+      "id": "studio_frost",
+      "name": "Studio Frost",
+      "description": "Higher matte diffusion with precision studio tick-mark music bar and subtle cool silver tone.",
+      "musicBarStyle": "STUDIO_TICKS",
+      "blurPercent": 72,
+      "frostPercent": 68,
+      "tintPercent": 26,
+      "cornerRadiusPercent": 40,
+      "ambientGlowPercent": 28,
+      "animationSpeed": 1.0,
+      "amoledTrueBlack": false,
+      "accentHex": "#CBD5E1"
+    },
+    {
+      "id": "warm_evening",
+      "name": "Warm Evening",
+      "description": "Soft warm-charcoal matte glass with animated squiggly music bar for relaxed night listening.",
+      "musicBarStyle": "SQUIGGLY",
+      "blurPercent": 58,
+      "frostPercent": 50,
+      "tintPercent": 24,
+      "cornerRadiusPercent": 60,
+      "ambientGlowPercent": 40,
+      "animationSpeed": 0.9,
+      "amoledTrueBlack": false,
+      "accentHex": "#E6C7A8"
+    },
+    {
+      "id": "clean_capsule",
+      "name": "Clean Capsule",
+      "description": "Modern understated matte glass with thick frosted capsule scrubber and crisp fast motion.",
+      "musicBarStyle": "CAPSULE",
+      "blurPercent": 50,
+      "frostPercent": 52,
+      "tintPercent": 20,
+      "cornerRadiusPercent": 65,
+      "ambientGlowPercent": 30,
+      "animationSpeed": 1.15,
+      "amoledTrueBlack": false,
+      "accentHex": "#E2E8F0"
+    }
+  ]
+}

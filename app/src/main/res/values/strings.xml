@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Luma</string>
+    <string name="cd_search">Search library</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_previous">Previous track</string>
+    <string name="cd_next">Next track</string>
+    <string name="cd_shuffle">Toggle shuffle</string>
+    <string name="cd_repeat">Toggle repeat</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_album_art">Album artwork</string>
+    <string name="cd_lyrics">Synced lyrics</string>
+    <string name="cd_queue">Playback queue</string>
+    <string name="cd_sleep">Sleep timer</string>
+    <string name="cd_sound">Equalizer and sound</string>
+    <string name="cd_glass_lab">Glass Lab appearance studio</string>
+    <string name="cd_ai_studio">AI Music Assistant and Cover Art</string>
+    <string name="cd_generate_art">Generate cover art</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="permission_audio_title">Local Music Access</string>
+    <string name="permission_audio_body">Grant audio library access to scan and play FLAC, MP3, WAV, M4A, and OPUS files directly from your device.</string>
+    <string name="permission_audio_cta">Scan Local Music</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_songs">Songs</string>
+    <string name="nav_folders">Folders</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_assistant">Studio AI</string>
+    <string name="ai_setup_notice">Connect Firebase setup to unlock live Gemini responses and AI cover art generation.</string>
+</resources>

@@ -1,0 +1,85 @@
+{
+  "app": {
+    "name": "Luma",
+    "packageId": "com.luma.music",
+    "designLanguage": "Classic Matte Frosted Liquid Glass (Clean, Professional, Understated)"
+  },
+  "colors": {
+    "matteDark": {
+      "canvasBackground": "#0B0D12",
+      "amoledTrueBlack": "#000000",
+      "matteGlassBase": "rgba(255, 255, 255, 0.06)",
+      "matteGlassElevated": "rgba(255, 255, 255, 0.10)",
+      "matteGlassActive": "rgba(255, 255, 255, 0.16)",
+      "matteBorderSubtle": "rgba(255, 255, 255, 0.13)",
+      "matteBorderActive": "rgba(255, 255, 255, 0.28)",
+      "textPrimary": "#F4F6FA",
+      "textSecondary": "#9DA6B8",
+      "textMuted": "#656E80",
+      "sliderTrackActive": "#F4F6FA",
+      "sliderTrackInactive": "rgba(255, 255, 255, 0.16)",
+      "sliderThumb": "#FFFFFF",
+      "accentRestrained": "#E2E8F0",
+      "accentWarmNeutral": "#D9A87E",
+      "accentCoolSlate": "#8AA8D6",
+      "accentSage": "#7EC4B2"
+    }
+  },
+  "typography": {
+    "primaryFontFamily": "Plus Jakarta Sans",
+    "secondaryFontFamily": "Inter",
+    "indicFallbackFonts": ["Noto Sans Gurmukhi", "Noto Sans Devanagari"],
+    "scale": {
+      "displayGreeting": { "sizeSp": 26, "weight": 700, "letterSpacingSp": -0.4 },
+      "screenTitle": { "sizeSp": 24, "weight": 700, "letterSpacingSp": -0.3 },
+      "trackTitleHero": { "sizeSp": 22, "weight": 700, "letterSpacingSp": -0.2 },
+      "lyricActive": { "sizeSp": 24, "weight": 700, "lineHeightSp": 33 },
+      "lyricInactive": { "sizeSp": 20, "weight": 500, "lineHeightSp": 29 },
+      "sectionHeader": { "sizeSp": 17, "weight": 600 },
+      "cardTitle": { "sizeSp": 15, "weight": 600 },
+      "body": { "sizeSp": 14, "weight": 500 },
+      "caption": { "sizeSp": 12, "weight": 500 },
+      "codecBadge": { "sizeSp": 11, "weight": 600, "letterSpacingSp": 0.3 }
+    }
+  },
+  "shapes": {
+    "buttonRadiusDp": 14,
+    "chipRadiusDp": 999,
+    "cardRadiusDefaultDp": 18,
+    "albumArtRadiusDp": 18,
+    "bottomDockRadiusDp": 24,
+    "miniPlayerRadiusDp": 18,
+    "sliderTrackHeightDp": 4,
+    "sliderThumbSizeDp": 16
+  },
+  "glassLabDefaults": {
+    "musicBarStyle": "SQUIGGLY",
+    "blurPercent": 52,
+    "blurMaxDp": 28,
+    "frostPercent": 60,
+    "tintPercent": 24,
+    "cornerRadiusPercent": 55,
+    "ambientGlowPercent": 35,
+    "animationSpeed": 1.0,
+    "amoledMode": false
+  },
+  "animations": {
+    "appLaunchDurationMs": 320,
+    "screenOpenDurationMs": 300,
+    "screenCloseDurationMs": 240,
+    "screenEnterScale": 0.96,
+    "nowPlayingMorphSpring": {
+      "dampingRatio": 0.84,
+      "stiffness": 380
+    },
+    "sheetSpring": {
+      "dampingRatio": 0.86,
+      "stiffness": 420
+    },
+    "buttonPressScale": 0.97,
+    "buttonSpring": {
+      "dampingRatio": 0.80,
+      "stiffness": 500
+    }
+  }
+}
